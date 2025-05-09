@@ -105,7 +105,7 @@ Milestone 5:  Evaluation and Optimization
 After getting the API set up, I tested it using random data that would suggest either normal or malicious activity. The API was able to take in the new input, preprocess it the same way as the training data, and return predictions. This helped confirm that the model could still perform on data it hadn’t seen before, and that the API actually worked the way it was supposed to. It also showed that the system could realistically be used in a real-world setup or connected to something bigger, like a larger security system.
 Example Inputs:
 
-References
+References <br>
 Built In. (n.d.). Train test split: What it means and how to use it. https://builtin.com/data-science/train-test-split#:~:text=Train%20test%20split%20is%20a,model%20performs%20on%20new%20data <br>
 Concept: Classification algorithms. Dataiku Knowledge Base. (n.d.). https://knowledge.dataiku.com/latest/ml-analytics/ml-concepts/concept-classification.html <br>
 FastAPI. (n.d.). FastAPI documentation. https://fastapi.tiangolo.com/ <br>
