@@ -39,10 +39,10 @@ Milestone 5: Model Evaluation and Visualization — Create confusion matrix, ROC
 
 Materials List:
 
-Jupyter Notebook
-VS Code / FastAPI Environment
-Public Datasets: CIC-IDS 2017, UNSW-NB15, UNSW 2018 IoT
-Python Libraries: scikit-learn, imbalanced-learn, pandas, seaborn, matplotlib, uvicorn
+1. Jupyter Notebook
+2. VS Code / FastAPI Environment
+3. Public Datasets: CIC-IDS 2017, UNSW-NB15, UNSW 2018 IoT
+4. Python Libraries: scikit-learn, imbalanced-learn, pandas, seaborn, matplotlib, uvicorn
 
 Deliverables:
 
@@ -55,16 +55,14 @@ Deliverables:
 
 Professional Accomplishments:
 
-Learned and applied preprocessing techniques for cybersecurity datasets
-- Implemented model evaluation strategies using ROC AUC and confusion matrix
+- Learned and applied preprocessing techniques for cybersecurity datasets
+- Learned foundational knowledge for Machine Learning, and developing different types of models.
 - Developed and deployed a FastAPI-based machine learning API
-Gained experience with real-world datasets and handling data imbalance using SMOTE
+- Gained experience with real-world datasets and handling data imbalance.
 
 Milestone 1:  Data Collection and Preprocessing
 
-  
 For our first milestone, we focused on collecting high-quality datasets and preprocessing the raw data to prepare it for training.
-
 We selected three widely recognized datasets used in network intrusion detection research:
 
 UNSW 2018 IoT Botnet Dataset — this contained both benign traffic and various botnet attacks.
@@ -72,10 +70,7 @@ UNSW-NB15 — a diverse dataset with attacks like Fuzzers, DoS, Exploits, Backdo
 CIC-IDS 2017 — which featured real-world traffic including DDoS, Botnet, and brute-force attacks.
 
 
-In addition to this, we had to standardize column labels and structure, combine datasets, drop irrelevant or duplicate columns and handle any potential missing values.
-
-
-And then finally, we had to convert categorical columns into numerical format using label encoding.
+In addition to this, we had to standardize column labels and structure, combine datasets, drop irrelevant or duplicate columns and handle any potential missing values. And then finally, we had to convert categorical columns into numerical format using label encoding.
 
 Milestone 2:  Feature Engineering and Selection
 
@@ -96,10 +91,8 @@ Milestone 3:  Model Development and Training
 For Milestone 3, we moved into the model training phase. I trained the model using our scaled and SMOTE-balanced training data, and then evaluated it to estimate how well it generalizes.
 The model consistently achieved near-perfect scores, which at first seemed like a good sign but I quickly realized that this might be too good to be true, since Random Forest could easily just memorize identifiers which could be leading to overfitting.
 
-
 To address this, I trained a second model using Logistic Regression, which is a linear classifier. Unlike Random Forests, logistic regression is more constrained and it assumes a linear relationship between input features. This can make it less prone to overfitting and forces the model to rely on general patterns in the data. While the logistic regression model didn't achieve perfect accuracy, it provided more realistic performance.
 We also evaluated the logistic regression model using unseen test data with good results.
-
 
 Milestone 4:  Deployment and Integration
 
@@ -111,7 +104,6 @@ Milestone 5:  Evaluation and Optimization
 
 After getting the API set up, I tested it using random data that would suggest either normal or malicious activity. The API was able to take in the new input, preprocess it the same way as the training data, and return predictions. This helped confirm that the model could still perform on data it hadn’t seen before, and that the API actually worked the way it was supposed to. It also showed that the system could realistically be used in a real-world setup or connected to something bigger, like a larger security system.
 Example Inputs:
-
 
 References
 Built In. (n.d.). Train test split: What it means and how to use it. https://builtin.com/data-science/train-test-split#:~:text=Train%20test%20split%20is%20a,model%20performs%20on%20new%20data
