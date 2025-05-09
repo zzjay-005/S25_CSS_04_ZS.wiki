@@ -106,17 +106,17 @@ After getting the API set up, I tested it using random data that would suggest e
 Example Inputs:
 
 References
-Built In. (n.d.). Train test split: What it means and how to use it. https://builtin.com/data-science/train-test-split#:~:text=Train%20test%20split%20is%20a,model%20performs%20on%20new%20data
-Concept: Classification algorithms. Dataiku Knowledge Base. (n.d.). https://knowledge.dataiku.com/latest/ml-analytics/ml-concepts/concept-classification.html 
-FastAPI. (n.d.). FastAPI documentation. https://fastapi.tiangolo.com/
-GeeksforGeeks. (2021, September 16). Deploying ML models as API using FastAPI. https://www.geeksforgeeks.org/deploying-ml-models-as-api-using-fastapi/
-GeeksforGeeks. (2021, September 28). ML: Handle missing data with Simple Imputer. https://www.geeksforgeeks.org/ml-handle-missing-data-with-simple-imputer/
-GeeksforGeeks. (2024, August 14). ML: Handling imbalanced data with SMOTE and Near Miss algorithm in Python. https://www.geeksforgeeks.org/ml-handling-imbalanced-data-with-smote-and-near-miss-algorithm-in-python/
-GeeksforGeeks. (2025, April 28). Logistic regression vs random forest classifier. https://www.geeksforgeeks.org/logistic-regression-vs-random-forest-classifier/
-GeeksforGeeks. (2025b, February 12). Label encoding in Python. https://www.geeksforgeeks.org/ml-label-encoding-of-datasets-in-python/
-Google. (n.d.). Classification: ROC and AUC | Machine learning | Google for developers. https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc
-Moustafa, N., & Slay, J. (2015). UNSW-NB15: A comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set). In Military Communications and Information Systems Conference (MilCIS). IEEE. https://research.unsw.edu.au/projects/unsw-nb15-dataset
-Moustafa, N., & Turnbull, B. (2019). An updated botnet dataset for machine learning applications. In 2019 International Conference on Machine Learning and Data Engineering (iCMLDE). IEEE.
-scikit-learn. (n.d.). Permutation importance vs random forest feature importance (MDI). https://scikit-learn.org/stable/auto_examples/inspection/plot_permutation_importance.html
-scikit-learn. (n.d.-a). Importance of feature scaling. https://scikit-learn.org/stable/auto_examples/preprocessing/plot_scaling_importance.html
+Built In. (n.d.). Train test split: What it means and how to use it. https://builtin.com/data-science/train-test-split#:~:text=Train%20test%20split%20is%20a,model%20performs%20on%20new%20data <br>
+Concept: Classification algorithms. Dataiku Knowledge Base. (n.d.). https://knowledge.dataiku.com/latest/ml-analytics/ml-concepts/concept-classification.html <br>
+FastAPI. (n.d.). FastAPI documentation. https://fastapi.tiangolo.com/ <br>
+GeeksforGeeks. (2021, September 16). Deploying ML models as API using FastAPI. https://www.geeksforgeeks.org/deploying-ml-models-as-api-using-fastapi/ <br>
+GeeksforGeeks. (2021, September 28). ML: Handle missing data with Simple Imputer. https://www.geeksforgeeks.org/ml-handle-missing-data-with-simple-imputer/ <br>
+GeeksforGeeks. (2024, August 14). ML: Handling imbalanced data with SMOTE and Near Miss algorithm in Python. https://www.geeksforgeeks.org/ml-handling-imbalanced-data-with-smote-and-near-miss-algorithm-in-python/ <br>
+GeeksforGeeks. (2025, April 28). Logistic regression vs random forest classifier. https://www.geeksforgeeks.org/logistic-regression-vs-random-forest-classifier/ <br>
+GeeksforGeeks. (2025b, February 12). Label encoding in Python. https://www.geeksforgeeks.org/ml-label-encoding-of-datasets-in-python/ <br>
+Google. (n.d.). Classification: ROC and AUC | Machine learning | Google for developers. https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc <br>
+Moustafa, N., & Slay, J. (2015). UNSW-NB15: A comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set). In Military Communications and Information Systems Conference (MilCIS). IEEE. https://research.unsw.edu.au/projects/unsw-nb15-dataset <br>
+Moustafa, N., & Turnbull, B. (2019). An updated botnet dataset for machine learning applications. In 2019 International Conference on Machine Learning and Data Engineering (iCMLDE). IEEE. <br>
+scikit-learn. (n.d.). Permutation importance vs random forest feature importance (MDI). https://scikit-learn.org/stable/auto_examples/inspection/plot_permutation_importance.html <br>
+scikit-learn. (n.d.-a). Importance of feature scaling. https://scikit-learn.org/stable/auto_examples/preprocessing/plot_scaling_importance.html <br>
 Sharafaldin, I., Lashkari, A. H., & Ghorbani, A. A. (2018). Toward generating a new intrusion detection dataset and intrusion traffic characterization. In Proceedings of the 4th International Conference on Information Systems Security and Privacy (ICISSP). SCITEPRESS. https://www.unb.ca/cic/datasets/ids-2017.html
